@@ -1,1 +1,1 @@
-# iplacex-discografica-api-fernanda_diaz
+API REST Spring para administración de discografías favoritas de empleados de IPLACEX
